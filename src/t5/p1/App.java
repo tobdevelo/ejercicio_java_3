@@ -1,4 +1,4 @@
-package t5;
+package t5.p1;
 public class App {
     public static void main(String[] args) throws Exception {
         Producto prod1 = new Producto();

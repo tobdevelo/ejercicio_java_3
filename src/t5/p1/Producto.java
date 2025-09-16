@@ -1,4 +1,4 @@
-package t5;
+package t5.p1;
  class Producto {
     String nombre;
     double precio;  
